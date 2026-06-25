@@ -6,7 +6,17 @@ I build production trading infrastructure — bots, performance dashboards, risk
 
 ---
 
-## Flagship Project
+## Flagship Projects
+
+### [Polymetrics](https://github.com/LiamX-Labs/polymetrics)
+
+Institutional-grade analytics platform for Polymarket prediction markets. Full-stack web app with live leaderboard sync, wallet-level performance analytics, behavioral classification, and 10+ interactive visualizations.
+
+```
+1,458 wallets analyzed · 8.3M+ positions · $17B+ volume tracked · 10+ chart types
+```
+
+`Python` `Flask` `SQLAlchemy` `PostgreSQL` `Plotly.js` `Pandas + NumPy` `Polymarket API`
 
 ### [Multi-Strategy Trading Platform](https://github.com/LiamX-Labs/multi-strategy-platform)
 
